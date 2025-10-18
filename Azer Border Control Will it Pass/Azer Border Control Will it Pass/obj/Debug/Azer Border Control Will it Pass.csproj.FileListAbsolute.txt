@@ -1,0 +1,10 @@
+C:\Users\Standard Computer's\Documents\GitHub\Azerbaijan-Border-Control-Will-it-Pass\Azer Border Control Will it Pass\Azer Border Control Will it Pass\obj\Debug\Azer Border Control Will it Pass.csproj.AssemblyReference.cache
+C:\Users\Standard Computer's\Documents\GitHub\Azerbaijan-Border-Control-Will-it-Pass\Azer Border Control Will it Pass\Azer Border Control Will it Pass\obj\Debug\Azer_Border_Control_Will_it_Pass.Form1.resources
+C:\Users\Standard Computer's\Documents\GitHub\Azerbaijan-Border-Control-Will-it-Pass\Azer Border Control Will it Pass\Azer Border Control Will it Pass\obj\Debug\Azer_Border_Control_Will_it_Pass.Properties.Resources.resources
+C:\Users\Standard Computer's\Documents\GitHub\Azerbaijan-Border-Control-Will-it-Pass\Azer Border Control Will it Pass\Azer Border Control Will it Pass\obj\Debug\Azer Border Control Will it Pass.csproj.GenerateResource.cache
+C:\Users\Standard Computer's\Documents\GitHub\Azerbaijan-Border-Control-Will-it-Pass\Azer Border Control Will it Pass\Azer Border Control Will it Pass\obj\Debug\Azer Border Control Will it Pass.csproj.CoreCompileInputs.cache
+C:\Users\Standard Computer's\Documents\GitHub\Azerbaijan-Border-Control-Will-it-Pass\Azer Border Control Will it Pass\Azer Border Control Will it Pass\bin\Debug\Azer Border Control Will it Pass.exe.config
+C:\Users\Standard Computer's\Documents\GitHub\Azerbaijan-Border-Control-Will-it-Pass\Azer Border Control Will it Pass\Azer Border Control Will it Pass\bin\Debug\Azer Border Control Will it Pass.exe
+C:\Users\Standard Computer's\Documents\GitHub\Azerbaijan-Border-Control-Will-it-Pass\Azer Border Control Will it Pass\Azer Border Control Will it Pass\bin\Debug\Azer Border Control Will it Pass.pdb
+C:\Users\Standard Computer's\Documents\GitHub\Azerbaijan-Border-Control-Will-it-Pass\Azer Border Control Will it Pass\Azer Border Control Will it Pass\obj\Debug\Azer Border Control Will it Pass.exe
+C:\Users\Standard Computer's\Documents\GitHub\Azerbaijan-Border-Control-Will-it-Pass\Azer Border Control Will it Pass\Azer Border Control Will it Pass\obj\Debug\Azer Border Control Will it Pass.pdb
