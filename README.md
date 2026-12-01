@@ -1,4 +1,4 @@
-# Azerbaijan Border Control — Will It Pass?
+# BorderPass AZ — Azerbaijan Customs Shipment Checker
 
 ![Azerbaijan Border Control](docs/banner.png)
 
@@ -31,7 +31,7 @@ A **Windows Forms (C# / .NET Framework 4.7.2)** desktop utility that screens per
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/Alivavi0054/Azerbaijan-Border-Control-Will-it-Pass.git
+   git clone https://github.com/Alivavi0054/BorderPass-AZ.git
    ```
 2. Open `Azer Border Control Will it Pass/Azer Border Control Will it Pass.sln` in Visual Studio.
 3. Press **F5** (Start) to build and launch the app.
